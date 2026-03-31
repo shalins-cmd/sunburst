@@ -1,19 +1,54 @@
 {
   "name": "Sunburst Chart with Labels",
-  "description": "Custom sunburst chart with labels using D3",
-  "resources": {
-    "js": ["https://d3js.org/d3.v7.min.js", "script.js"],
-    "css": ["style.css"]
+  "id": "sunburst_chart_labels",
+  "version": "1.0",
+  "description": "Custom Sunburst chart with labels using D3",
+
+  "author": {
+    "name": "Your Name"
   },
-  "data": {
-    "dimensions": [
-      { "id": "level1", "label": "Level 1" },
-      { "id": "level2", "label": "Level 2" },
-      { "id": "level3", "label": "Level 3" }
+
+  "resources": {
+    "js": [
+      "https://d3js.org/d3.v7.min.js",
+      "script.js"
     ],
-    "metrics": [
-      { "id": "value", "label": "Value" }
+    "css": [
+      "style.css"
     ]
   },
-  "style": {}
+
+  "data": {
+    "dimensions": [
+      {
+        "id": "level1",
+        "name": "Level 1"
+      },
+      {
+        "id": "level2",
+        "name": "Level 2"
+      },
+      {
+        "id": "level3",
+        "name": "Level 3"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "value",
+        "name": "Value"
+      }
+    ]
+  },
+
+  "style": {},
+
+  "components": [
+    {
+      "id": "main",
+      "type": "viz",
+      "js": "script.js",
+      "css": "style.css"
+    }
+  ]
 }
